@@ -1,6 +1,6 @@
 {
-  "sourceFile": "salary_data_merged_20260928_125422.json",
-  "sourceSha256": "fd5c0c1f486a56659fe752854d187dbe56d2e6f21422c51d1d1b5442ecb365ef",
+  "sourceFile": "salary_data_merged_20261127_160527.json",
+  "sourceSha256": "b97451b40d9bbeb7028f8205e207985e3adffc1067955258ef8e5a6e54138aa3",
   "methodVersion": "2026-09-28",
   "exclusionCounts": {
     "salary_not_numeric": 109,

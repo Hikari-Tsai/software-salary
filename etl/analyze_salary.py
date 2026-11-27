@@ -38,8 +38,8 @@ ROLE_RULES = [
 # are classified; the remainder stays unclassified instead of defaulting to software.
 COMPANY_RULES = [
     ("資安", r"trend micro|txone|cycraft|netskope|teamt5|資安|全景軟體"),
-    ("半導體 / 硬體", r"tsmc|synopsys|cadence|nvidia|\bamd\b|asml|micron|asus|supermicro|hon hai|台達|微星|半導體|電子|光寶|智邦|鴻勁|新代|聯發|聯詠"),
-    ("金融", r"bank|銀行|金控|證券|保險|金融|binance|幣安|交易|加密|quant|kronos"),
+    ("半導體 / 硬體", r"tsmc|synopsys|cadence|nvidia|\bamd\b|asml|micron|asus|supermicro|nxp|applied materials|hon hai|台達|微星|半導體|電子|光寶|智邦|鴻勁|新代|聯發|聯詠"),
+    ("金融", r"bank|銀行|金控|證券|保險|金融|binance|幣安|支付|中租|chailease|交易|加密|quant|kronos"),
     ("遊戲 / 博弈", r"遊戲|博[弈奕]|gaming|games|gamania"),
     ("電商 / 平台", r"91app|pchome|momo|pinkoi|shopline|gogox|dcard|yahoo|購物|電商"),
     ("外商 / 大型科技", r"google|microsoft|amazon|\bibm\b|servicenow|salesforce|\bmeta\b|抖音|外商|美商|歐商"),

@@ -32,6 +32,7 @@ COMPANY_ALIAS_GROUPS: dict[str, tuple[str, ...]] = {
         "國泰世華銀行",
         "國泰世華銀行股份有限公司",
     ),
+    "Chailease 中租控股": ("chailease", "中租", "中租控股"),
     "Chunghwa Telecom 中華電信": (
         "cht",
         "中華電信",
@@ -76,7 +77,7 @@ COMPANY_ALIAS_GROUPS: dict[str, tuple[str, ...]] = {
     "KKCompany 科科科技": ("kkcompany", "科科科技"),
     "Microsoft 微軟": ("microsoft", "微軟", "微軟air&d"),
     "Amazon 亞馬遜": ("amazon", "亞馬遜"),
-    "ASUS 華碩": ("asus", "華碩", "華碩電腦"),
+    "ASUS 華碩": ("asus", "華碩", "華碩電腦", "華碩電腦股份有限公司"),
     "Delta Electronics 台達電子": (
         "delta electronics",
         "台達",
@@ -113,6 +114,7 @@ COMPANY_ALIAS_GROUPS: dict[str, tuple[str, ...]] = {
     "Taiwan Mobile 台灣大哥大": ("taiwan mobile", "台灣大哥大"),
     "TPIsoftware 昕力資訊": ("tpisoftware", "昕力", "昕力資訊"),
     "Trend Micro 趨勢科技": (
+        "trend",
         "trend micro",
         "trendmicro",
         "trendmicro趨勢科技",
